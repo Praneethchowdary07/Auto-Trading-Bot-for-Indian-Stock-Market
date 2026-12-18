@@ -1,3 +1,5 @@
+![Auto Trading Bot](assets/cover.svg)
+
 # 📈 Auto-Trading Bot for Indian Stock Market (Nifty 50)
 
 Welcome to one of the most **practical, signal-driven, and recruiter-magnet** projects you'll come across!  
